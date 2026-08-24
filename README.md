@@ -19,7 +19,7 @@
 ## 👋 Hola, mi nombre es Diego Torres Mijarra
 
 
-Soy **Desarrollador Full Stack** en **[Originpath Group](https://originpath.com)**, donde trabajo como desarrollador
+Soy **Desarrollador Web Full Stack** en **[Originpath Group](https://originpath.com)**, donde trabajo como desarrollador
 FullStack para **[SignyourDocs](https://www.signyourdocs.com)**, una plataforma de firma digital avanzada en la nube. Participo en todas las fases del
 desarrollo: diseño de arquitectura, implementación, testing, despliegue y mantenimiento.
 
