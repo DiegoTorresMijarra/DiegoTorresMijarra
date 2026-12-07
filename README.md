@@ -1,5 +1,5 @@
-<div style="text-align:center;">
-  <img src="https://raw.githubusercontent.com/DiegoTorresMijarra/DiegoTorresMijarra/master/images/banner2.jpeg" alt="banner" style="max-width: 300px; border-radius: 15px;">
+<div align="center">
+  <img src="https://raw.githubusercontent.com/DiegoTorresMijarra/DiegoTorresMijarra/master/images/bannerV2.jpg" alt="banner">
 </div>
 
 <p align="center">
@@ -16,39 +16,61 @@
 
 <hr>
 
-## 👋 Hola, mi nombre es Diego Torres Mijarra
+<h2 align="center">👋 Hola, mi nombre es Diego Torres Mijarra</h2>
 
+<p align="center">
+  Soy <b>Desarrollador Web Full Stack</b> en <a href="https://sotec-consulting.com"><b>Sotec Consulting</b></a> para la <a href="https://www.comillas.edu"><b>Universidad Pontificia de Comillas</b></a>.
+</p>
 
-Soy **Desarrollador Web Full Stack** en **[Originpath Group](https://originpath.com)**, donde trabajo como desarrollador
-FullStack para **[SignyourDocs](https://www.signyourdocs.com)**, una plataforma de firma digital avanzada en la nube. Participo en todas las fases del
-desarrollo: diseño de arquitectura, implementación, testing, despliegue y mantenimiento.
+- ⚙️ **Backend:** especializado en **.NET** y **Java**
+- 🎨 **Frontend:** especializado en **Angular** y **Astro**
+- 📱 **Multiplataforma:** **Blazor** (.NET) y **Kotlin**
+- ☁️ **Infraestructura:** **AWS** serverless (Lambda, Terraform, EventBridge/SQS)
+- 🔄 **Ciclo completo:** acostumbrado a trabajar en todas las fases del desarrollo de software
 
-Estoy especializado en **.NET y Java** para backend, **Angular** para frontend, e infraestructura **AWS**
-(serverless con Lambda, Terraform, EventBridge/SQS). Antes de esto pasé por Getronics desarrollando aplicaciones
-internas con Java, Spring Boot y React.
-
-Tengo muchas ganas de seguir aprendiendo, así que no tengas ningún problema en comentarme si hay algún error o
-mejora 😉
-
-Espero que te guste lo que encuentres 😊
-
-[//]: # (<p align="center">)
-
-[//]: # (  <img src="https://img.shields.io/badge/🎨_Creativo-8E5FD9?style=flat" alt="Creativo"/>)
-
-[//]: # (  <img src="https://img.shields.io/badge/🧠_Resolutivo-2D6E96?style=flat" alt="Resolutivo"/>)
-
-[//]: # (  <img src="https://img.shields.io/badge/🗂️_Organizado-1F9E85?style=flat" alt="Organizado"/>)
-
-[//]: # (  <img src="https://img.shields.io/badge/✅_Responsable-D98E2B?style=flat" alt="Responsable"/>)
-
-[//]: # (  <img src="https://img.shields.io/badge/🤝_Trabajo_en_equipo-3E8B4A?style=flat" alt="Trabajo en equipo"/>)
-
-[//]: # (</p>)
+<p align="center">
+  <em> Uso los repos un poco para todo: proyectos personales, pruebas de concepto y ejercicios de aprendizaje.</em><br>
+  <br> Espero que te guste lo que encuentres 😊
+</p>
 
 <hr>
 
-### Tecnologias:
+<details>
+<summary><b>🧭 ¿Quién soy? Trayectoria y formación</b></summary>
+<br>
+
+> Antes de dedicarme al software pasé por las Ciencias Sociales, lo que me aportó una visión transversal a la hora de
+> resolver problemas. Pero lo que me apasiona de verdad es programar y aprender día a día.
+
+#### 💼 <ins>Experiencia</ins>
+
+##### [Sotec Consulting](https://sotec-consulting.com) · Desarrollador Full Stack · _Actualidad_
+
+Desarrollo web para la Universidad Pontificia de Comillas.
+
+##### [Originpath Group](https://originpath.com) · Desarrollador Full Stack
+
+Desarrollador principal de [SignyourDocs](https://www.signyourdocs.com), plataforma de firma digital avanzada en la
+nube. Lideré la migración de un monolito Java/Angular a .NET y Angular sobre AWS Lambda.
+
+`.NET` `Java` `Angular` `AWS` `Terraform` `PostgreSQL`
+
+##### [Getronics](https://www.getronics.com) · Desarrollador Full Stack
+
+Aplicaciones internas para la gestión de la empresa.
+
+`Java` `Spring Boot` `React` `PostgreSQL` `Docker`
+
+#### 🎓 <ins>Formación</ins>
+
+- **Técnico Superior en Desarrollo de Aplicaciones Web (DAW)** · IES Luis Vives, Leganés · 2024
+- **Doble Grado en Ciencias Políticas y Sociología** · Universidad Carlos III de Madrid · 2018 – 2021
+
+</details>
+
+<hr>
+
+<h3 align="center">🛠️ Tecnologías</h3>
 
 <table align="center">
 <tr>
@@ -66,6 +88,7 @@ Espero que te guste lo que encuentres 😊
 **🎨 Frontend**<br><br>
 <a href="https://github.com/DiegoTorresMijarra/ExamenAngularDiegoTorresMijarra"><img src="https://img.shields.io/badge/Angular-DD0031?style=flat&logo=angular&logoColor=white" alt="Angular"/></a>&nbsp;
 <img src="https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB" alt="React"/>&nbsp;
+<img src="https://img.shields.io/badge/Astro-BC52EE?style=flat&logo=astro&logoColor=white" alt="Astro"/>&nbsp;
 <a href="https://github.com/DiegoTorresMijarra?tab=repositories&q=&type=&language=typescript&sort="><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white" alt="TypeScript"/></a>
 
 </td>
@@ -91,16 +114,15 @@ Espero que te guste lo que encuentres 😊
 
 <hr>
 
-### Contacto:
+<h3 align="center">📫 Contacto</h3>
 
-<div style="display: flex; justify-content: center;">
-<div style="width: 80%;">
+<p align="center">
+  Si quieres más info sobre mí o quieres que colaboremos en algún proyecto juntos, no dudes en contactar conmigo.
+</p>
 
-[![Correo Personal](https://img.shields.io/badge/Gmail-diegotorresmijarra%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=101010)](mailto:diegotorresmijarra@gmail.com)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Diego_Torres_Mijarra-0077B5?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=101010)](https://www.linkedin.com/in/diego-torres-mijarra)
-
-</div>
-</div>
+<p align="center">
+  <a href="mailto:diegotorresmijarra@gmail.com"><img src="https://img.shields.io/badge/Gmail-diegotorresmijarra%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white" alt="Correo personal"/></a>
+  <a href="https://www.linkedin.com/in/diego-torres-mijarra"><img src="https://img.shields.io/badge/LinkedIn-Diego_Torres_Mijarra-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+</p>
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=16334A&height=100&section=footer"/>
