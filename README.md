@@ -2,6 +2,12 @@
   <img src="https://raw.githubusercontent.com/DiegoTorresMijarra/DiegoTorresMijarra/master/images/bannerV2.jpg" alt="banner">
 </div>
 
+<br>
+
+<p align="right">
+  <em>❝ Monesvoling ~ cooking Spaghetti Code ❞</em> 🍝
+</p>
+
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=DiegoTorresMijarra&label=Profile%20views&color=2D6E96&style=flat" alt="Profile views"/>
   <img src="https://img.shields.io/github/followers/DiegoTorresMijarra?style=social" alt="DiegoTorresMijarra github followers"/>
