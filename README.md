@@ -5,7 +5,7 @@
 <br>
 
 <p align="right">
-  <em>❝ Monesvoling ~ cooking Spaghetti Code ❞</em> 🍝
+  <em>❝ Monesvoling ~ Cooking Spaghetti Code ❞</em> 🍝
 </p>
 
 <p align="center">
